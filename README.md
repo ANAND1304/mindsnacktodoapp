@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Mindsnack TODO App
 
 A production-ready TODO application built with React Native, Expo Router, Clerk Authentication, and Supabase.
@@ -90,3 +91,6 @@ See the full documentation in the project files for:
 ---
 
 Built with ❤️ for Mindsnack Technical Assessment
+=======
+# mindsnacktodoapp
+>>>>>>> bab2f57e92153b8d4d356c5eeb689647828df6a5
